@@ -28,7 +28,7 @@ for(j=0;j<n;j++)
 c[i][j]=a[i][j]+b[i][j];
 }
 }
-printf(the resultant matrix is\n");
+printf("the resultant matrix is\n");
 for(i=0;i<m;i++)
 {
 for(j=0;j<n;j++)
